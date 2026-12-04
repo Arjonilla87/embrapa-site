@@ -1,3 +1,31 @@
 ﻿DATA / HORA,COLOCAÇÃO,NOME,OPÇÃO,CARGO,SUBÁREA,STATUS,UNIDADE,LOTAÇÃO,EVENTO,ALTERACOES
 04/12/2026 - 04:02:15,7º PPP,2026-09-10,40000035,Assistente,Operador de Máquinas Agrícolas e Veículos,Aceitou,CPATSA - Semiárido,Petrolina,NOVO,
 04/12/2026 - 13:31:51,10º PPP,GISELY MOREIRA VITALINO,40000084,Técnico,Manejo Vegetal,Contratado,CPATSA - Semiárido,Petrolina,ALTERADO,STATUS: Aceitou → Contratado
+04/12/2026 - 20:36:50,6º AC,VINICIUS FERRAZ NASCIMENTO,40000062,Pesquisador,Entomologia Agrícola,Aceitou,CPAMT - Agrossilvipastoril,Sinop,NOVO,
+04/12/2026 - 20:36:50,59º AC,ROBERTO ALVES BORGES JUNIOR,40000084,Técnico,Manejo Vegetal,Aceitou,CNPGC - Gado Corte,Campo Grande,NOVO,
+04/12/2026 - 20:36:50,8º PCD,WEVERTON PERONI SANTOS,40000084,Técnico,Manejo Vegetal,Desistente,,,NOVO,
+04/12/2026 - 20:36:50,8º AC,VINICIUS FONSECA DOS SANTOS,40000062,Pesquisador,Entomologia Agrícola,Aceitou,CPACP - Maranhão,Balsas,NOVO,
+04/12/2026 - 20:36:50,7º PPP,MATHEUS DOS SANTOS SANTOS,40000035,Assistente,Operador de Máquinas Agrícolas e Veículos,Contratado,CPATSA - Semiárido,Petrolina,NOVO,
+04/12/2026 - 20:36:50,60º AC,BRUNO OSORIO VILAS BOAS,40000084,Técnico,Manejo Vegetal,Aceitou,CNPGC - Gado Corte,Campo Grande,NOVO,
+04/12/2026 - 20:36:50,9º PCD,HENRIQUE GARMATTER ANDRZEJEWSKI,40000084,Técnico,Manejo Vegetal,Aceitou,CNPT - Trigo,Passo Fundo,NOVO,
+04/12/2026 - 20:36:50,10º PCD,ERIKA LOPES DA SILVA,40002271,Analista,"Administrativo, Suprimento, Manutenção e Serviços",Convocado,,,NOVO,
+04/12/2026 - 20:36:50,2º PCD,LUCAS ADJUTO ULHOA,40000062,Pesquisador,Entomologia Agrícola,Aceitou,CPAMN - Meio Norte,Teresina,NOVO,
+04/12/2026 - 20:36:50,42º AC,UBIRAJARA DOS SANTOS THOMAZ,40000035,Assistente,Operador de Máquinas Agrícolas e Veículos,Desistente,,,NOVO,
+04/12/2026 - 20:36:50,2º PPP,ANDREA APARECIDA SANTOS OLIVEIRA,40000062,Pesquisador,Entomologia Agrícola,Aceitou,CPATU - Amaz. Oriental,Belém,NOVO,
+04/12/2026 - 20:36:50,16º PPP,JOSE MARIO FERREIRA DE SOUZA,40000084,Técnico,Manejo Vegetal,Convocado,,,NOVO,
+04/12/2026 - 20:36:50,7º AC,KAMILA EMMANUELLA XAVIER DE AZEVEDO,40000062,Pesquisador,Entomologia Agrícola,Aceitou,CPATSA - Semiárido,Petrolina,NOVO,
+04/12/2026 - 20:36:50,43º AC,EDER LUIS ROCHA ORTIZ,40000035,Assistente,Operador de Máquinas Agrícolas e Veículos,Convocado,,,NOVO,
+04/12/2026 - 20:36:50,16º PPP,DANIELE DE AMORIM ALVES,40000084,Técnico,Manejo Vegetal,Desistente,,,NOVO,
+04/12/2026 - 20:36:50,41º AC,CLEIDIR DE SANTANA SOUZA,40000035,Assistente,Operador de Máquinas Agrícolas e Veículos,Desistente,CPAF/AP - Amapá,Macapá,ALTERADO,STATUS: Aceitou → Desistente
+04/12/2026 - 20:36:50,34º AC,DANILO CARDOSO LAVARDA,40000035,Assistente,Operador de Máquinas Agrícolas e Veículos,Contratado,CNPGC - Gado Corte,Campo Grande,ALTERADO,STATUS: Aceitou → Contratado
+04/12/2026 - 20:36:50,7º PCD,RAFAEL DE LIMA ERAZO,40000084,Técnico,Manejo Vegetal,Desistente,,,ALTERADO,STATUS: Convocado → Desistente
+04/12/2026 - 20:36:50,18º AC,BRUNA ALANA HAUPT PACINI,40000932,Analista,Sistema de Produção Vegetal,Contratado,CPACP - Maranhão,Balsas,ALTERADO,STATUS: Aceitou → Contratado
+04/12/2026 - 20:36:50,53º AC,RAPHAEL NARCIZO,40002271,Analista,"Administrativo, Suprimento, Manutenção e Serviços",Contratado,CENARGEN,Brasília,ALTERADO,STATUS: Aceitou → Contratado
+04/12/2026 - 20:36:50,9º PCD,CESAR FAYER DE CAMPOS,40002271,Analista,"Administrativo, Suprimento, Manutenção e Serviços",Desistente,,,ALTERADO,COLOCAÇÃO: 1º PCD → 9º PCD; OPÇÃO: 40001814 → 40002271; STATUS: Contratado → Desistente; UNIDADE: CNPGC - Gado Corte → ; LOTAÇÃO: Campo Grande → 
+04/12/2026 - 20:36:50,51º AC,MAURO BRUNO DA SILVA SAMPAIO,40002271,Analista,"Administrativo, Suprimento, Manutenção e Serviços",Contratado,CPAA - Amaz. Ocidental,Manaus,ALTERADO,STATUS: Aceitou → Contratado
+04/12/2026 - 20:36:50,44º AC,DANIELA OLIVEIRA ORNELAS,40000084,Técnico,Manejo Vegetal,Contratado,CPATSA - Semiárido,Petrolina,ALTERADO,STATUS: Aceitou → Contratado
+04/12/2026 - 20:36:50,54º AC,IRIANA LOVATO,40002271,Analista,"Administrativo, Suprimento, Manutenção e Serviços",Aceitou,CPAF/AP - Amapá,Macapá,ALTERADO,STATUS: Convocado → Aceitou
+04/12/2026 - 20:36:50,72º AC,JONATHAN EZEQUIEL DE SOUZA BAZILIO,40000188,Técnico,Laboratório,Contratado,CPAA - Amaz. Ocidental,Manaus,ALTERADO,STATUS: Aceitou → Contratado
+04/12/2026 - 20:36:50,46º AC,LUIZ EDUARDO DE MORAIS FERNANDES FONTES,40000084,Técnico,Manejo Vegetal,Contratado,CPAO - Agro Oeste,Dourado,ALTERADO,STATUS: Aceitou → Contratado
+04/12/2026 - 20:36:50,43º AC,ICARO BORGES TAVARES,40000084,Técnico,Manejo Vegetal,Contratado,CPACT - Clima Temp,Pelotas,ALTERADO,STATUS: Aceitou → Contratado
+04/12/2026 - 20:36:50,12º PPP,PEDRO LUIZ TAVARES DE MIRANDA,40002271,Analista,"Administrativo, Suprimento, Manutenção e Serviços",Contratado,CPAF/AC - Acre,Rio Branco,ALTERADO,STATUS: Aceitou → Contratado

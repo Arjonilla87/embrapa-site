@@ -1,11 +1,11 @@
 {
-  "last_update": "04/12/2026 - 13:31:51",
+  "last_update": "04/12/2026 - 20:36:50",
   "business_days_elapsed": 301,
-  "total_convocados": 1235,
-  "total_aceitou": 37,
-  "total_contratados": 902,
-  "pct_desistencias": 23.7,
-  "convocados_hoje": 0,
+  "total_convocados": 1250,
+  "total_aceitou": 35,
+  "total_contratados": 912,
+  "pct_desistencias": 24.0,
+  "convocados_hoje": 3,
   "media_diaria_mm10": 4,
   "avg_days_convocado_to_aceitou": 7.6
 }

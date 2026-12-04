@@ -2,7 +2,7 @@
   "buckets": [
     {
       "range": "1-5",
-      "count": 9
+      "count": 8
     },
     {
       "range": "6-10",
@@ -37,30 +37,20 @@
       "opcao": "40000035",
       "cargo": "Assistente",
       "subarea": "Operador de Máquinas Agrícolas e Veículos",
-      "convocados": 52,
-      "aceitou": 5,
-      "contratados": 30,
-      "vagas_abertas": 2
-    },
-    {
-      "bucket": "1-5",
-      "opcao": "40000062",
-      "cargo": "Pesquisador",
-      "subarea": "Entomologia Agrícola",
-      "convocados": 7,
-      "aceitou": 1,
-      "contratados": 5,
-      "vagas_abertas": 5
+      "convocados": 54,
+      "aceitou": 2,
+      "contratados": 32,
+      "vagas_abertas": 3
     },
     {
       "bucket": ">20",
       "opcao": "40000084",
       "cargo": "Técnico",
       "subarea": "Manejo Vegetal",
-      "convocados": 78,
+      "convocados": 84,
       "aceitou": 14,
-      "contratados": 44,
-      "vagas_abertas": 54
+      "contratados": 47,
+      "vagas_abertas": 51
     },
     {
       "bucket": "1-5",
@@ -78,8 +68,8 @@
       "cargo": "Técnico",
       "subarea": "Laboratório",
       "convocados": 96,
-      "aceitou": 2,
-      "contratados": 56,
+      "aceitou": 1,
+      "contratados": 57,
       "vagas_abertas": 1
     },
     {
@@ -117,10 +107,10 @@
       "opcao": "40002271",
       "cargo": "Analista",
       "subarea": "Administrativo, Suprimento, Manutenção e Serviços",
-      "convocados": 73,
-      "aceitou": 3,
-      "contratados": 45,
-      "vagas_abertas": 7
+      "convocados": 75,
+      "aceitou": 1,
+      "contratados": 48,
+      "vagas_abertas": 6
     },
     {
       "bucket": "1-5",

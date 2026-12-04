@@ -1,26 +1,16 @@
 DATA,OPÇÃO,CARGO,SUBÁREA,NOME,UNIDADE
 ,40001001,Pesquisador,Sanidade Aquícola,GUSTAVO CLAUDIANO,CNPASA - Pesca
 2026-02-06,40000632,Pesquisador,Fitotecnia,OSVALDO JOSE FERREIRA JUNIOR,CNPSO - Soja
-2026-04-22,40000932,Analista,Sistema de Produção Vegetal,BRUNA ALANA HAUPT PACINI,CPAF/RO - Rondônia
 2026-08-21,40001690,Pesquisador,Biologia Avançada,JULIANA JOSÉ,CNPH - Hortaliças
 2026-09-05,40002494,Pesquisador,Ciências Sociais Aplicadas à Agropecuária,MARINA EDUARTE PEREIRA,CPAA - Amaz. Ocidental
 2026-09-19,40000062,Pesquisador,Entomologia Agrícola,JOAO RAFAEL SILVA SOARES,CNPMS - Milho e Sorgo
 2026-09-19,40000188,Tecnico,Laboratório,IGOR LIMA ALVARENGA,
-2026-10-10,40000035,Assistente,Operador de Máquinas Agrícolas e Veículos,DANILO CARDOSO LAVARDA,CNPGC - Gado Corte
 2026-10-10,40000035,Assistente,Operador de Máquinas Agrícolas e Veículos,MARLON DOS SANTOS CABRAL,
-2026-10-10,40000188,Tecnico,Laboratório,JONATHAN EZEQUIEL DE SOUZA BAZILIO,CPAA - Amaz. Ocidental
-2026-10-27,40000084,Tecnico,Manejo Vegetal,DANIELA OLIVEIRA ORNELAS,CPATSA - Semiárido
-2026-10-27,40000084,Tecnico,Manejo Vegetal,ICARO BORGES TAVARES,CPACT - Clima Temp
-2026-10-27,40000084,Tecnico,Manejo Vegetal,LUIZ EDUARDO DE MORAIS FERNANDES FONTES,CPAO - Agro Oeste
-2026-11-07,40002271,Analista,"Administrativo, Suprimento, Manutenção e Serviços",MAURO BRUNO DA SILVA SAMPAIO,CPAA - Amaz. Ocidental
-2026-11-07,40002271,Analista,"Administrativo, Suprimento, Manutenção e Serviços",PEDRO LUIZ TAVARES DE MIRANDA,CPAF/AC - Acre
-2026-11-13,40002271,Analista,"Administrativo, Suprimento, Manutenção e Serviços",RAPHAEL NARCIZO,CENARGEN
 2026-11-13,40000084,Tecnico,Manejo Vegetal,MARLON ANTONIO DEBRINO,CNPSO - Soja
 2026-11-14,40000084,Tecnico,Manejo Vegetal,ANTONIO DE PAULA OLIVEIRA JUNIOR,CNPA - Algodão
 2026-11-14,40000084,Tecnico,Manejo Vegetal,DOUGLATH ALVES CORREA FERNANDES,CNPAB - Agrobiologia
 2026-11-14,40000084,Tecnico,Manejo Vegetal,GUSTAVO MOREIRA PAROLIN,CNPSO - Soja
 2026-11-14,40000084,Tecnico,Manejo Vegetal,MARTA CLAUZET LEITE DE SOUZA,CNPA - Algodão
-2026-11-28,40000035,Assistente,Operador de Máquinas Agrícolas e Veículos,CLEIDIR DE SANTANA SOUZA,CPAF/AP - Amapá
 2026-11-28,40000035,Assistente,Operador de Máquinas Agrícolas e Veículos,RONALDO PAIVA COSTA,CPAMN - Meio Norte
 2026-11-28,40003706,Pesquisador,Melhoramento Genético Vegetal,ANA  LUIZA SOBRAL PAIVA,CPAMN - Meio Norte
 2026-11-28,40003706,Pesquisador,Melhoramento Genético Vegetal,DANILO ARAUJO GOMES,CNPAT - Agro Tropical
@@ -35,4 +25,12 @@ DATA,OPÇÃO,CARGO,SUBÁREA,NOME,UNIDADE
 2026-11-28,40000084,Tecnico,Manejo Vegetal,DANILO HENRIQUE DEGOLIM OLIVEIRA,CPATC - Tabuleiros
 2026-11-28,40000084,Tecnico,Manejo Vegetal,DEFHERSON SANTOS DIAS,CPATU - Amaz. Oriental
 2026-11-28,40000084,Tecnico,Manejo Vegetal,RAPHAELA CARVALHO PANIAGO,CNPAT - Agro Tropical
-2026-12-04,40000035,Assistente,Operador de Máquinas Agrícolas e Veículos,2026-09-10,CPATSA - Semiárido
+2026-12-04,40002271,Analista,"Administrativo, Suprimento, Manutenção e Serviços",IRIANA LOVATO,CPAF/AP - Amapá
+2026-12-04,40000062,Pesquisador,Entomologia Agrícola,ANDREA APARECIDA SANTOS OLIVEIRA,CPATU - Amaz. Oriental
+2026-12-04,40000062,Pesquisador,Entomologia Agrícola,KAMILA EMMANUELLA XAVIER DE AZEVEDO,CPATSA - Semiárido
+2026-12-04,40000062,Pesquisador,Entomologia Agrícola,LUCAS ADJUTO ULHOA,CPAMN - Meio Norte
+2026-12-04,40000062,Pesquisador,Entomologia Agrícola,VINICIUS FERRAZ NASCIMENTO,CPAMT - Agrossilvipastoril
+2026-12-04,40000062,Pesquisador,Entomologia Agrícola,VINICIUS FONSECA DOS SANTOS,CPACP - Maranhão
+2026-12-04,40000084,Tecnico,Manejo Vegetal,BRUNO OSORIO VILAS BOAS,CNPGC - Gado Corte
+2026-12-04,40000084,Tecnico,Manejo Vegetal,HENRIQUE GARMATTER ANDRZEJEWSKI,CNPT - Trigo
+2026-12-04,40000084,Tecnico,Manejo Vegetal,ROBERTO ALVES BORGES JUNIOR,CNPGC - Gado Corte
