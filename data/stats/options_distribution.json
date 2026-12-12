@@ -2,7 +2,7 @@
   "buckets": [
     {
       "range": "1-5",
-      "count": 8
+      "count": 7
     },
     {
       "range": "6-10",
@@ -37,20 +37,20 @@
       "opcao": "40000035",
       "cargo": "Assistente",
       "subarea": "Operador de Máquinas Agrícolas e Veículos",
-      "convocados": 54,
-      "aceitou": 2,
+      "convocados": 55,
+      "aceitou": 3,
       "contratados": 32,
-      "vagas_abertas": 3
+      "vagas_abertas": 2
     },
     {
       "bucket": ">20",
       "opcao": "40000084",
       "cargo": "Técnico",
       "subarea": "Manejo Vegetal",
-      "convocados": 84,
-      "aceitou": 14,
+      "convocados": 88,
+      "aceitou": 16,
       "contratados": 47,
-      "vagas_abertas": 51
+      "vagas_abertas": 49
     },
     {
       "bucket": "1-5",
@@ -60,16 +60,6 @@
       "convocados": 5,
       "aceitou": 0,
       "contratados": 4,
-      "vagas_abertas": 1
-    },
-    {
-      "bucket": "1-5",
-      "opcao": "40000188",
-      "cargo": "Técnico",
-      "subarea": "Laboratório",
-      "convocados": 96,
-      "aceitou": 1,
-      "contratados": 57,
       "vagas_abertas": 1
     },
     {
@@ -97,7 +87,7 @@
       "opcao": "40002022",
       "cargo": "Pesquisador",
       "subarea": "Ciência de Dados",
-      "convocados": 9,
+      "convocados": 12,
       "aceitou": 0,
       "contratados": 5,
       "vagas_abertas": 1

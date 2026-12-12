@@ -1,0 +1,13 @@
+﻿DATA / HORA,COLOCAÇÃO,NOME,OPÇÃO,CARGO,SUBÁREA,STATUS,UNIDADE,LOTAÇÃO,EVENTO,ALTERACOES
+12/12/2026 - 20:30:36,73º AC,HANDERSON FURQUIM DOS SANTOS,40000188,Técnico,Laboratório,Desistente,CPAF/RO - Rondônia,Porto Velho,NOVO,
+12/12/2026 - 20:30:36,9º AC,CRYSTTIAN ARANTES PAIXAO,40002022,Pesquisador,Ciência de Dados,Desistente,CPAP - Pantanal,Corumbá,NOVO,
+12/12/2026 - 20:30:36,64º AC,ALLEF VINICIUS OLIVEIRA SILVA,40000084,Técnico,Manejo Vegetal,Convocado,,,NOVO,
+12/12/2026 - 20:30:36,61º AC,MIRELLA MONTIBELLER,40000084,Técnico,Manejo Vegetal,Desistente,,,NOVO,
+12/12/2026 - 20:30:36,44º AC,SILVANIO DE ALMEIDA DA SILVA,40000035,Assistente,Operador de Máquinas Agrícolas e Veículos,Aceitou,CPAF/AP - Amapá,Macapá,NOVO,
+12/12/2026 - 20:30:36,8º AC,MARIA VITORIA RODRIGUES OLIVEIRA,40002022,Pesquisador,Ciência de Dados,Desistente,CPAP - Pantanal,Corumbá,NOVO,
+12/12/2026 - 20:30:36,62º AC,MAURO PAIVA,40000084,Técnico,Manejo Vegetal,Aceitou,CPATC - Tabuleiros,Aracaju,NOVO,
+12/12/2026 - 20:30:36,7º AC,VITOR HUGO MIRANDA MOURAO,40002022,Pesquisador,Ciência de Dados,Convocado,CPAP - Pantanal,Corumbá,NOVO,
+12/12/2026 - 20:30:36,63º AC,PEDRO LEON DE BRITO BARROSO DE CARVALHO,40000084,Técnico,Manejo Vegetal,Desistente,,,NOVO,
+12/12/2026 - 20:30:36,74º AC,LUCIARA MATTOSO DOMINGUES,40000188,Técnico,Laboratório,Aceitou,CPAF/RO - Rondônia,Porto Velho,NOVO,
+12/12/2026 - 20:30:36,16º PPP,JOSE MARIO FERREIRA DE SOUZA,40000084,Técnico,Manejo Vegetal,Aceitou,CPATSA - Semiárido,Petrolina,ALTERADO,STATUS: Convocado → Aceitou; UNIDADE:  → CPATSA - Semiárido; LOTAÇÃO:  → Petrolina
+12/12/2026 - 20:30:36,43º AC,EDER LUIS ROCHA ORTIZ,40000035,Assistente,Operador de Máquinas Agrícolas e Veículos,Desistente,,,ALTERADO,STATUS: Convocado → Desistente
