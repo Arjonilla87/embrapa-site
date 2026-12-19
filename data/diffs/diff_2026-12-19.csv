@@ -1,0 +1,7 @@
+﻿DATA / HORA,COLOCAÇÃO,NOME,OPÇÃO,CARGO,SUBÁREA,STATUS,UNIDADE,LOTAÇÃO,EVENTO,ALTERACOES
+19/12/2026 - 10:43:01,66º AC,GABRIELE SANTIAGO DE CAMPOS,40000084,Técnico,Manejo Vegetal,Convocado,,,NOVO,
+19/12/2026 - 10:43:01,65º AC,RICARDO ELSO LEAO,40000084,Técnico,Manejo Vegetal,Aceitou,CPACT - Clima Temp,Pelotas,NOVO,
+19/12/2026 - 10:43:01,5º PPP,DIMAS RODRIGUES FELIX,40000002,Técnico,Manejo Animal,Convocado,CPAF/RO - Rondônia,Porto Velho,NOVO,
+19/12/2026 - 10:43:01,11º PCD,ADRIANO NERVIS,40002271,Analista,"Administrativo, Suprimento, Manutenção e Serviços",Convocado,,,NOVO,
+19/12/2026 - 10:43:01,10º PCD,ERIKA LOPES DA SILVA,40002271,Analista,"Administrativo, Suprimento, Manutenção e Serviços",Desclassificado,,,ALTERADO,STATUS: Convocado → Desclassificado
+19/12/2026 - 10:43:01,64º AC,ALLEF VINICIUS OLIVEIRA SILVA,40000084,Técnico,Manejo Vegetal,Aceitou,CNPAF - Arroz e Feijão,Palmas,ALTERADO,STATUS: Convocado → Aceitou; UNIDADE:  → CNPAF - Arroz e Feijão; LOTAÇÃO:  → Palmas
